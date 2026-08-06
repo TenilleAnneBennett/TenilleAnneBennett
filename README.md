@@ -1,22 +1,43 @@
-# Hi, I'm Tenille 👋
+# Hi, I'm Tenille Bennett 👋
 
 AI Transformation Leader with 20+ years' experience helping enterprise organisations adopt emerging technologies and turn them into measurable business outcomes.
 
-Currently building AI applications using Claude Code while helping organisations understand how AI can be successfully adopted at enterprise scale.
+Currently exploring AI-native software development using Claude Code while building enterprise AI products and delivery methodologies.
 
-## Current Focus
+---
 
-🚀 Ask Annie – AI Digital Safety Companion
+## 🚀 Current Projects
 
-🤖 Claude Code
+### Ask Annie
+AI-powered digital safety companion helping people make safer online decisions.
 
-☁️ AWS Bedrock
+Current focus:
 
-🧠 Enterprise AI Adoption
+- Claude Code
+- Enterprise AI Adoption
+- Prompt Engineering
+- AI Safety
+- Modern Software Engineering
+- Accessibility
 
-🏗️ AI Operating Models
+---
 
-## Technologies
+## 🌍 Areas of Expertise
+
+- Enterprise AI Transformation
+- AI Enablement
+- Executive Stakeholder Management
+- Operating Models
+- AI Adoption
+- AI Governance
+- Discovery Workshops
+- Statement of Work Creation
+- AI Delivery
+- Professional Services Leadership
+
+---
+
+## 🛠 Technologies
 
 - Claude Code
 - Claude
@@ -27,9 +48,15 @@ Currently building AI applications using Claude Code while helping organisations
 - TypeScript
 - React
 - Node.js
-- GitHub
 
-## What interests me
+---
 
-Helping organisations move from AI experimentation to measurable business transformation.
+## 🎯 Current Learning Journey
 
+I'm actively developing my expertise in:
+
+- Claude Code
+- AI-native software development
+- Agentic AI
+- Enterprise AI consulting
+- AI delivery methodologies
