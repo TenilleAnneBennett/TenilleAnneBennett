@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Tenille 👋
 
-<!--
-**TenilleAnneBennett/TenilleAnneBennett** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Transformation Leader with 20+ years' experience helping enterprise organisations adopt emerging technologies and turn them into measurable business outcomes.
 
-Here are some ideas to get you started:
+Currently building AI applications using Claude Code while helping organisations understand how AI can be successfully adopted at enterprise scale.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+
+🚀 Ask Annie – AI Digital Safety Companion
+
+🤖 Claude Code
+
+☁️ AWS Bedrock
+
+🧠 Enterprise AI Adoption
+
+🏗️ AI Operating Models
+
+## Technologies
+
+- Claude Code
+- Claude
+- AWS Bedrock
+- Azure AI
+- Microsoft Copilot
+- Copilot Studio
+- TypeScript
+- React
+- Node.js
+- GitHub
+
+## What interests me
+
+Helping organisations move from AI experimentation to measurable business transformation.
+
